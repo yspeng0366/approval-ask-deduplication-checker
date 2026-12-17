@@ -1,0 +1,6 @@
+# Example configuration only — every value below is illustrative,
+# not a recommendation for any real workflow or account.
+merge_threshold: 3        # example: still-needed asks at/above this
+                          # count are batched into one briefing
+expiry_grace_seconds: 0   # example: no grace; expires_at < now is stale
+topic_normalization: case_and_whitespace  # example: duplicate matching
